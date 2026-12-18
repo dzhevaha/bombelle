@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bombelle. Nine perfumed bath bombs in one box</title>
+<meta name="description" content="A set of nine perfumed bath bombs pressed with skincare oils, packed by hand in one box.">
+<meta name="theme-color" content="#f9c2cd">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <script type="module" crossorigin src="./assets/index-CVfQpCgA.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CxUdIOOf.css">
+</head>
+<body>
+<div class="load" role="status"><div class="tub"><i></i><b></b><b></b><b></b><b></b></div><p>Running the bath, <span id="pct">0</span>%</p></div>
+<header class="nav">
+  <a class="maker" href="#top" aria-label="Vauclair, home"></a>
+  <nav aria-label="Main"><a href="#scents">Scents</a><a href="#order">The box</a></nav>
+  <button class="btn small" type="button" data-buy>Buy the set</button>
+</header>
+
+<!-- sits behind the 3D canvas, so bombs and foam pass in front of the type -->
+<div class="stage" id="stage">
+  <section class="hero" id="hero" aria-label="Bombelle">
+    <h1><span id="word">Bombelle</span></h1>
+    <p class="lead">Nine bath bombs, perfumed like fine fragrance and pressed with the oils from your skincare shelf.</p>
+  </section>
+  <div class="scents" id="scent-stage"></div>
+  <div class="pager" id="pager" role="group" aria-label="Scents">
+    <button type="button" class="arrow" data-go="-1" aria-label="Previous scent"><svg viewBox="0 0 24 24"><path d="M14.5 5 7.5 12l7 7"/></svg></button>
+    <div class="beads"></div>
+    <button type="button" class="arrow" data-go="1" aria-label="Next scent"><svg viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7"/></svg></button>
+    <p aria-live="polite"><b id="pageNow">1</b> of 9</p>
+  </div>
+</div>
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<div class="hero-buy"><button class="btn" type="button" data-buy>Buy the set, €148</button></div>
+<main>
+  <div id="top" class="run-hero"></div>
+  <div id="scents" class="run-scents"></div>
+  <section id="order" class="order">
+    <div class="box-side">
+      <div id="boxSpot"></div>
+      <p id="boxCaption" aria-live="polite">All nine, packed by hand.</p>
+    </div>
+    <div class="buy" id="orderSlot"></div>
+  </section>
+  <footer>
+    <div class="f-top">
+      <div class="f-brand"><a class="maker" href="#top" aria-label="Vauclair, home"></a><p>A small bath house making soaps, salts and bombs in short runs since 2011.</p></div>
+      <div><h3>Bombelle</h3><ul><li><a href="#scents">Nine scents</a></li><li><a href="#order">The box</a></li><li><button type="button" data-buy>Order the set</button></li></ul></div>
+      <div><h3>Delivery</h3><p>Free in the EU, two to four days.<br>Unopened boxes can come back within 14 days.</p></div>
+      <div><h3>In the bath</h3><p>Fill the tub first, then let one bomb go. Contains fragrance, so test on your wrist if your skin is sensitive.</p></div>
+      <div><h3>Contact</h3><p><a href="mailto:hello@vauclair.example">hello@vauclair.example</a><br>Weekdays, 9 to 17</p></div>
+    </div>
+    <div class="f-end"><p>© 2026 Vauclair</p><p>Vegan and cruelty free</p><p>Vauclair and Bombelle are concept brands</p></div>
+  </footer>
+</main>
+
+<dialog id="pop" tabindex="-1" aria-label="Order the set" data-lenis-prevent>
+  <button type="button" class="close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+  <div class="pop-pic"><img src="./box.webp" alt="Open box with nine bath bombs" width="900" height="900"></div>
+  <div class="buy" id="popSlot"></div>
+</dialog>
+
+<template id="buyForm">
+    <form novalidate>
+      <h2>Take all nine home</h2>
+      <p class="sum">Nine bombs of 180 g in a rigid keepsake box. Free delivery in the EU, at your door in two to four days.</p>
+      <div class="row qty">
+        <span>Boxes</span>
+        <div class="stepper" role="group" aria-label="Boxes">
+          <button type="button" data-d="-1" aria-label="One box less">−</button><output data-qty>1</output><button type="button" data-d="1" aria-label="One box more">+</button>
+        </div>
+        <strong class="total" data-total>€148</strong>
+      </div>
+      <div class="two">
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      </div>
+      <label>Delivery address<input name="address" autocomplete="street-address" required></label>
+      <label class="check"><input type="checkbox" data-gift><span>It’s a gift, add a handwritten card</span></label>
+      <label data-note hidden>What should the card say?<textarea name="note" rows="2" maxlength="160"></textarea></label>
+      <p class="err" data-err role="alert"></p>
+      <button class="btn wide" type="submit">Order the set</button>
+      <p class="fine">You pay after we confirm the order by email.</p>
+    </form>
+    <div class="done" hidden tabindex="-1">
+      <h2>Closed and on its way to you</h2>
+      <p data-done></p>
+      <button class="btn" type="button" data-again>Open the box again</button>
+    </div>
+</template>
+</body>
+</html>

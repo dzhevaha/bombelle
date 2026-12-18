@@ -1,0 +1,9 @@
+node_modules/
+dist/
+gen/tex-src/
+.claude/
+.DS_Store
+Thumbs.db
+
+Bombelle.html
+.standalone

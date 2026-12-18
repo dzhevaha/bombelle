@@ -1,0 +1,32 @@
+// Nine bombs. a/b/c = powder colours, bg/ink = page colours while the scent is on stage, fizz = colour it leaves in the water.
+export const SCENTS = [
+  { id: 'fraise', name: ['Petite', 'Fraise'], a: '#d50f1c', b: '#ff8d78', c: '#86040f', bg: '#f8b9c0', ink: '#8a0a1c', fizz: '#f03a48',
+    line: 'Wild strawberries still warm from the sun, crushed mint and cold cream.',
+    skin: 'Strawberry seed oil and squalane melt into the water and leave skin soft without a greasy film.', water: 'strawberry red' },
+  { id: 'rose', name: ['Damask', 'Rose'], a: '#f7a9bb', b: '#fde0e3', c: '#e0567f', bg: '#fcd9dc', ink: '#a3123f', fizz: '#f58aa8',
+    line: 'Rose petals picked before sunrise, lychee and a clean white musk.',
+    skin: 'Rosehip oil and shea butter for dry shoulders, elbows and shins.', water: 'pale pink, with petals' },
+  { id: 'orange', name: ['Blood', 'Orange'], a: '#f4672a', b: '#ffb24a', c: '#d8321c', bg: '#ffcfa6', ink: '#9c1f0c', fizz: '#ff8a3c',
+    line: 'Freshly torn peel, neroli blossom and a little benzoin resin.',
+    skin: 'A stable form of vitamin C and sweet orange oil to wake up dull skin.', water: 'sunset orange' },
+  { id: 'honey', name: ['Honey', 'Milk'], a: '#fbe3a4', b: '#fff5d8', c: '#e08a12', bg: '#ffe79c', ink: '#783605', fizz: '#ffd35c',
+    line: 'Warm oat milk, acacia honey and the inside of a vanilla pod.',
+    skin: 'Colloidal oat calms skin that feels tight, itchy or tired of winter.', water: 'milky gold' },
+  { id: 'fig', name: ['Green', 'Fig'], a: '#8fae4a', b: '#cfdd92', c: '#b3214f', bg: '#d7e5b2', ink: '#2c4a14', fizz: '#a9c860',
+    line: 'Snapped fig leaf, coconut flesh and sun on cedar wood.',
+    skin: 'Prebiotic inulin and glycerin hold on to moisture long after the towel.', water: 'soft leaf green' },
+  { id: 'salt', name: ['Sea', 'Salt'], a: '#1f4fd0', b: '#e9f2ff', c: '#0c2a8c', bg: '#bcd8f7', ink: '#11309a', fizz: '#5c8cf0',
+    line: 'Cold spray, clary sage and driftwood with a mineral, ambery finish.',
+    skin: 'Magnesium flakes and Atlantic salt for legs that did too much today.', water: 'clear cobalt' },
+  { id: 'violet', name: ['Violet', 'Hour'], a: '#8d62d6', b: '#e6d9fb', c: '#5a2ba6', bg: '#dccdf6', ink: '#451a80', fizz: '#a987ea',
+    line: 'Iris butter, crushed violet leaf and the soft side of cashmere wood.',
+    skin: 'Ceramides and lavender water to settle the skin before bed.', water: 'dusky lilac' },
+  { id: 'cacao', name: ['Cacao', 'Nuit'], a: '#5b2c1c', b: '#f6dcc4', c: '#34150c', bg: '#f3cfbb', ink: '#57200f', fizz: '#b9795a',
+    line: 'Dark cacao, black pepper and a spoon of whipped tonka cream.',
+    skin: 'Cocoa butter and caffeine for smooth, slightly glossy skin.', water: 'creamy cocoa' },
+  { id: 'pear', name: ['Golden', 'Pear'], a: '#fbeee0', b: '#f3d3c0', c: '#d9a441', bg: '#fdecd6', ink: '#8a2230', fizz: '#f7dcae',
+    line: 'Ripe pear, brioche and ambrette seed. The one to save for last.',
+    skin: 'Niacinamide, pearl powder and real gold leaf for an even, lit glow.', water: 'pearl, with gold flecks' },
+];
+export const PRICE = 148;
+export const HERO = { bg: '#f9c2cd', ink: '#a30f2d' };
